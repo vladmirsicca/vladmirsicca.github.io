@@ -30,7 +30,7 @@ Mathématiques pour l'Économie - Naïla Hayek, Jean-Pierre Leca
 
 **Vendredi**
 
-12h30 - 14h00 (TD 14): salle 404 - Centre Assas
+12h30 - 14h00 (TD 14): salle 404 - Centre Assas (Yanis)
 
 **Rattrapage du 11/11**
 
@@ -79,4 +79,6 @@ On va avoir deux interros. Il faut aller aux interros dans la séance à laquell
 
 **06/11/2026:** [Exercices extras](https://drive.google.com/file/d/1ah79FuQiBqzEv33dY8cG2oqH9n0zdAlV/view?usp=drive_link) | [Surface](https://drive.google.com/file/d/1kuqKP4X-vhhJVwL4eP4Lp30m7sCG8B_h/view?usp=drive_link) : Réponse (d)
 
-**13/11/2026:** [Exercices extras](https://drive.google.com/file/d/1OJX30eHv2eAzWrdtnzFhopwpaoe1fJT0/view?usp=sharing) | [Surface](https://drive.google.com/file/d/1mbdcgeLrCMgEEGBPDtpmoV1d0blDyIcm/view?usp=sharing)
+**13/11/2026:** [Exercices extras](https://drive.google.com/file/d/1OJX30eHv2eAzWrdtnzFhopwpaoe1fJT0/view?usp=sharing) | [Surface](https://drive.google.com/file/d/1mbdcgeLrCMgEEGBPDtpmoV1d0blDyIcm/view?usp=sharing) : Réponse (b)
+
+**20/11/2026:** [Exercices extras](https://drive.google.com/file/d/1tWrjMixOtx2zORzs0mFRlGi7l8b5FC_V/view?usp=sharing) | [Surface](https://drive.google.com/file/d/15rB09QeVIwFFJNc-MyBEDUm8_fFF9q5O/view?usp=sharing)
