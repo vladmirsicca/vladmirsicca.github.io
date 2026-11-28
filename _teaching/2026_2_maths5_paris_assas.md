@@ -82,3 +82,5 @@ On va avoir deux interros. Il faut aller aux interros dans la séance à laquell
 **13/11/2026:** [Exercices extras](https://drive.google.com/file/d/1OJX30eHv2eAzWrdtnzFhopwpaoe1fJT0/view?usp=sharing) | [Surface](https://drive.google.com/file/d/1mbdcgeLrCMgEEGBPDtpmoV1d0blDyIcm/view?usp=sharing) : Réponse (b)
 
 **20/11/2026:** [Exercices extras](https://drive.google.com/file/d/1tWrjMixOtx2zORzs0mFRlGi7l8b5FC_V/view?usp=sharing) | [Surface](https://drive.google.com/file/d/15rB09QeVIwFFJNc-MyBEDUm8_fFF9q5O/view?usp=sharing)
+
+**27/11/2026:** [Exercices extras](https://drive.google.com/file/d/1mex-5ymGUeLTq4_EaRdjkY16ERxB8ERm/view?usp=sharing) | [Surface](https://drive.google.com/file/d/1sB3gSjqitELtLbEFxxmzOxjO7oih-15d/view?usp=sharing)
